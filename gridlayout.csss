@@ -1,0 +1,76 @@
+/* mobile */
+.container {
+    display:grid;
+    grid-template-areas:
+    "header"
+    "nav"
+    "content"
+    "ads"
+    "footer";
+    grid-template-rows: auto auto 1fr auto auto ;
+    min-height: 100vh;
+
+}
+/* tab */
+@media only screen and (min-width: 768px) {
+    .container {
+        grid-template-areas:
+        "header header"
+        "nav content"
+        "ads ads"
+        "footer footer";
+        grid-template-rows: auto 1fr auto auto;
+        grid-template-columns: 200px 1fr ;
+    }
+
+}
+
+/* desktop */
+@media only screen and (min-width: 1024px) {
+
+}
+
+header {
+    grid-area: header;
+    background-color: rgb(231, 208, 145);
+    border-radius: 10px;
+    color: rgb(220, 11, 11);
+
+}
+nav {
+    grid-area: nav;
+    background-color: rgb(219, 4, 4);
+    border-radius: 10px;
+    color: black;
+
+}
+.content {
+    grid-area: content;
+    background-color: rgb(9, 9, 9);
+    border-radius: 10px;
+    color: rgb(251, 247, 247);(255, 255, 255);
+
+}
+
+main {
+    grid-area: main;
+    background-color: rgb(237, 4, 4);
+    border-radius: 10px;
+    color: black;
+
+}
+.ads {
+    grid-area: ads;
+    background-color: rgb(243, 3, 3);
+    border-radius: 10px;
+    color: black;
+
+}
+footer {
+    grid-area: footer;
+    background-color: rgb(234, 211, 180);
+    border-radius: 10px;
+    color: rgb(9, 9, 9);
+
+}
+    
